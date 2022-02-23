@@ -1,3 +1,5 @@
+Need to get .env.local
+
 ```
 npm install
 ```
