@@ -6,4 +6,6 @@ npm install
 
 ```pscale auth login```
 
+```pscale org switch```
+
 ```pscale connect solring main --port 3309```
